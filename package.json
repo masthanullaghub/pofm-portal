@@ -1,0 +1,25 @@
+{
+  "name": "pofm-portal",
+  "version": "1.0.0",
+  "description": "POFM Portal - Port Operations & Freight Management System",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js",
+    "migrate": "psql -U postgres -d pofm_portal -f backend/database/schema.sql",
+    "seed": "psql -U postgres -d pofm_portal -f backend/database/seed.sql"
+  },
+  "keywords": [
+    "customs",
+    "declaration",
+    "freight",
+    "port",
+    "operations"
+  ],
+  "author": "POFM Team",
+  "license": "MIT",
+  "engines": {
+    "node": "18.x",
+    "npm": "9.x"
+  }
+}
